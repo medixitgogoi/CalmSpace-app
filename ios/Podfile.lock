@@ -10,12 +10,12 @@ PODS:
   - hermes-engine (0.78.2):
     - hermes-engine/Pre-built (= 0.78.2)
   - hermes-engine/Pre-built (0.78.2)
-  - lottie-ios (4.6.0)
-  - lottie-react-native (7.3.8):
+  - lottie-ios (4.5.0)
+  - lottie-react-native (7.2.3):
     - DoubleConversion
     - glog
     - hermes-engine
-    - lottie-ios (= 4.6.0)
+    - lottie-ios (= 4.5.0)
     - RCT-Folly (= 2024.11.18.00)
     - RCTRequired
     - RCTTypeSafety
@@ -33,7 +33,7 @@ PODS:
     - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - Yoga
-  - razorpay-core-pod (1.0.7)
+  - razorpay-core-pod (1.0.9)
   - razorpay-pod (1.5.0):
     - razorpay-core-pod
   - RCT-Folly (2024.11.18.00):
@@ -1622,7 +1622,7 @@ PODS:
     - React-logger (= 0.78.2)
     - React-perflogger (= 0.78.2)
     - React-utils (= 0.78.2)
-  - RNCAsyncStorage (2.2.0):
+  - RNCAsyncStorage (2.2.1):
     - DoubleConversion
     - glog
     - hermes-engine
@@ -1643,7 +1643,7 @@ PODS:
     - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - Yoga
-  - RNCClipboard (1.16.3):
+  - RNCClipboard (1.17.2):
     - DoubleConversion
     - glog
     - hermes-engine
@@ -1664,7 +1664,7 @@ PODS:
     - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
     - Yoga
-  - RNCPicker (2.11.4):
+  - RNCPicker (2.13.4):
     - DoubleConversion
     - glog
     - hermes-engine
@@ -2002,9 +2002,9 @@ SPEC CHECKSUMS:
   fmt: a40bb5bd0294ea969aaaba240a927bd33d878cdd
   glog: eb93e2f488219332457c3c4eafd2738ddc7e80b8
   hermes-engine: 2771b98fb813fdc6f92edd7c9c0035ecabf9fee7
-  lottie-ios: 8f959969761e9c45d70353667d00af0e5b9cadb3
-  lottie-react-native: 22122765e565594e814d8308c948547e0ec2c4ad
-  razorpay-core-pod: c7f3ac3d214c1a7fac4e9a59c1de7eac02130573
+  lottie-ios: a881093fab623c467d3bce374367755c272bdd59
+  lottie-react-native: e5972c13a13cdf9e2ea8db862c8cac058b81d00a
+  razorpay-core-pod: 7ecea8ed3c47751e6a958f6c88126ea068f8c8fc
   razorpay-pod: f634f1b8397eb54d547f25d35291f679545ddf17
   RCT-Folly: 36fe2295e44b10d831836cc0d1daec5f8abcf809
   RCTDeprecation: be794de7dc6ed8f9f7fbf525f86e7651b8b68746
@@ -2066,9 +2066,9 @@ SPEC CHECKSUMS:
   ReactAppDependencyProvider: b48473fe434569ff8f6cb6ed4421217ebcbda878
   ReactCodegen: 78b64f0ad96ef733616f54d0c20923f6c67287fd
   ReactCommon: 547db015202a80a5b3e7e041586ea54c4a087180
-  RNCAsyncStorage: efa02b644121f4e1f7f33e712f4f82c30aa4ff4a
-  RNCClipboard: 41b301766fd5ec1d91b4cd7130607a2e99518bb2
-  RNCPicker: f5f663affca4d2c9ecfb192a9e3a3a5af1f107e6
+  RNCAsyncStorage: b6fba6b811f77a8c8a9a715192bb10e63e96cbdb
+  RNCClipboard: 49071ddd8324a9b3648b1571a3d0e3d4ba95d6a2
+  RNCPicker: 8f4b5f5d0cd39d07dd0dc2392ff33ff7119b6b69
   RNScreens: 7a4eb8a0fe4dc5537e10559ddedc4709a9cd0561
   RNVectorIcons: 3a2173c340d645b9af2dfe39801ae470a1b0a9a7
   SocketRocket: d4aabe649be1e368d1318fdf28a022d714d65748
@@ -2076,4 +2076,4 @@ SPEC CHECKSUMS:
 
 PODFILE CHECKSUM: 1e13a28d02d7cd2970144da859ad387ec71753ae
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0
